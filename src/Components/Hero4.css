@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100..900&family=Outfit:wght@100..900&display=swap');
+
+.hero4 {
+  width: 100%;
+  padding: 100px 20px;
+  background: linear-gradient(135deg, #f8f9fc, #ffffff);
+}
+
+.hero4-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Header */
+.hero4-header {
+  text-align: center;
+  margin-bottom: 70px;
+}
+
+.hero4-header h2 {
+  font-family: "Poppins", sans-serif;
+  font-size: 2.8rem;
+  color: #111;
+  margin-bottom: 15px;
+}
+
+.hero4-header p {
+  font-family: "Outfit", sans-serif;
+  color: #555;
+  max-width: 700px;
+  margin: auto;
+}
+
+/* Steps */
+.hero4-steps {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 25px;
+}
+
+/* Step Card */
+.hero4-step {
+  background: #fff;
+  padding: 35px 25px;
+  border-radius: 16px;
+  text-align: center;
+  transition: 0.3s;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+}
+
+.hero4-step:hover {
+  transform: translateY(-10px);
+}
+
+.hero4-step span {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: orange;
+  font-family: "Poppins", sans-serif;
+}
+
+.hero4-step h3 {
+  margin: 15px 0 10px;
+  font-family: "Poppins", sans-serif;
+  font-size: 1.2rem;
+  color: #111;
+}
+
+.hero4-step p {
+  font-family: "Outfit", sans-serif;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+/* Responsive */
+@media (max-width: 1100px) {
+  .hero4-steps {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .hero4-steps {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero4-header h2 {
+    font-size: 2.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero4-steps {
+    grid-template-columns: 1fr;
+  }
+}

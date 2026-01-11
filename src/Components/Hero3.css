@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100..900&family=Outfit:wght@100..900&display=swap');
+
+.hero3 {
+  width: 100%;
+  padding: 90px 20px;
+  background: #ffffff;
+}
+
+.hero3-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Header */
+.hero3-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.hero3-header h2 {
+  font-family: "Poppins", sans-serif;
+  font-size: 2.8rem;
+  color: #111;
+  margin-bottom: 15px;
+}
+
+.hero3-header p {
+  font-family: "Outfit", sans-serif;
+  font-size: 1.05rem;
+  color: #555;
+  max-width: 650px;
+  margin: auto;
+}
+
+/* Grid */
+.hero3-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+/* Card */
+.hero3-card {
+  background: rgb(237, 233, 228);
+  padding: 30px;
+  border-radius: 14px;
+  transition: 0.3s;
+}
+
+.hero3-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.hero3-card h3 {
+  font-family: "Poppins", sans-serif;
+  font-size: 1.3rem;
+  margin-bottom: 12px;
+  color: #111;
+}
+
+.hero3-card p {
+  font-family: "Outfit", sans-serif;
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .hero3-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .hero3-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero3-header h2 {
+    font-size: 2.1rem;
+  }
+}
